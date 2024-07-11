@@ -1,1 +1,1 @@
-Welcome to the 2024-friendogly wiki!
+![image](https://github.com/woowacourse-teams/2024-friendogly/assets/110461155/6d2a3ff6-ca6c-4235-9276-e0c5b7bcfa34)
