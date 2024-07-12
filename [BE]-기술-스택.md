@@ -52,7 +52,7 @@ https://spring.io/projects/spring-boot#support
 
 ---
 
-## 6. 문서화 도구 - Swagger 또는 Spring REST Docs + Swagger
+## 6. 문서화 도구 - Spring REST Docs + Swagger
 
 - 안드로이드 팀에서는 웹에서 API를 테스트할 수 있는 환경을 제공한다는 점에서 Swagger를 선호한다.
-- 하지만 프로덕션 코드가 지저분해질 수 있다는 문제점이 있으며, 이를 해결하기 위해 Spring REST Docs와 함께 사용하는 것을 고려하고 있다.
+- Swagger만 사용하는 경우 프로덕션 코드가 지저분해질 수 있다는 문제점이 있다. 이를 해결하기 위해 Spring REST Docs와 함께 사용한다.
