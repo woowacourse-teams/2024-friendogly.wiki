@@ -7,7 +7,7 @@
 
 <h3> 🗣 Ground Rule </h3>
 <ul>
-<li><a href="">팀 규칙</a></li>
+<li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99">팀 규칙</a></li>
 </ul>
 
 <h3> ✏️ Conventions </h3>
