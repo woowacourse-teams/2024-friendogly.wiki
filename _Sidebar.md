@@ -12,6 +12,7 @@
 
 <h3> ✏️ Conventions </h3>
 <ul>
+<li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%EB%B0%98%EA%B0%91%EA%B0%9C%EC%9D%98-%EB%B8%8C%EB%9E%9C%EC%B9%AD-%EC%A0%84%EB%9E%B5">반갑개의 브랜칭 전략</a></li>
     <li><a href="">반갑개 안드로이드 코드 컨벤션</a></li>
 
 <li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%5BBE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98">반갑개 백엔드 코드 컨벤션 </a></li>
