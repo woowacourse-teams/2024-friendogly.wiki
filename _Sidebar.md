@@ -44,6 +44,13 @@
 
 <ul>
 <li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%E2%9C%8F%EF%B8%8F-%EB%B0%98%EA%B0%91%EA%B0%9C-Tech-%EC%97%90%EB%94%94#pr%EC%97%90-%EB%8C%80%ED%95%9C-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94">PR에 대한 단위 테스트 자동화</a></li>
+
+<li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%E2%9C%8F%EF%B8%8F-%EB%B0%98%EA%B0%91%EA%B0%9C-Tech-%EC%97%90%EB%94%94#pr%EC%97%90-%EB%8C%80%ED%95%9C-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94">NaverMap Fragment UX 개선</a></li>
+
+<li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%E2%9C%8F%EF%B8%8F-%EB%B0%98%EA%B0%91%EA%B0%9C-Tech-%EC%97%90%EB%94%94#pr%EC%97%90-%EB%8C%80%ED%95%9C-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94">에러 핸들링</a></li>
+
+<li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%E2%9C%8F%EF%B8%8F-%EB%B0%98%EA%B0%91%EA%B0%9C-Tech-%EC%97%90%EB%94%94#pr%EC%97%90-%EB%8C%80%ED%95%9C-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94">Unauthorized 에러 분기 처리</a></li>
+
 </ul>
 
 **벼리**
