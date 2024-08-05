@@ -80,4 +80,7 @@
 **도도**
 
 <ul>
+ <li>
+ <a href ="https://github.com/woowacourse-teams/2024-friendogly/wiki/%EC%84%9C%EB%B2%84-%EC%8A%A4%EC%9B%A8%EA%B1%B0-%EC%A0%91%EC%86%8D%EC%95%88%EB%90%98%EB%8A%94-%EB%B2%84%EA%B7%B8-%EC%88%98%EC%A0%95">서버 스웨거 접속이 왜 안될까?</a>
+</li>
 </ul>
