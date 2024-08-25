@@ -45,16 +45,17 @@
 <ul>
 <li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%E2%9C%8F%EF%B8%8F-%EB%B0%98%EA%B0%91%EA%B0%9C-Tech-%EC%97%90%EB%94%94#pr%EC%97%90-%EB%8C%80%ED%95%9C-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94">PR에 대한 단위 테스트 자동화</a></li>
 
-<li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%E2%9C%8F%EF%B8%8F-%EB%B0%98%EA%B0%91%EA%B0%9C-Tech-%EC%97%90%EB%94%94#pr%EC%97%90-%EB%8C%80%ED%95%9C-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94">Google Play Store 배포 자동화</a></li>
+<li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%E2%9C%8F%EF%B8%8F-%EB%B0%98%EA%B0%91%EA%B0%9C-Tech-%EC%97%90%EB%94%94#oauth-20-%EB%A1%9C%EA%B7%B8%EC%9D%B8%EC%9D%B4%EB%9E%80">반갑개 OAuth 2.0 로그인을 해보아요</a></li>
 
-<li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%E2%9C%8F%EF%B8%8F-%EB%B0%98%EA%B0%91%EA%B0%9C-Tech-%EC%97%90%EB%94%94#pr%EC%97%90-%EB%8C%80%ED%95%9C-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94">NaverMap Fragment UX 개선</a></li>
+<li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%E2%9C%8F%EF%B8%8F-%EB%B0%98%EA%B0%91%EA%B0%9C-Tech-%EC%97%90%EB%94%94#%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%ED%86%B5%EC%8B%A0-%EC%97%90%EB%9F%AC-%ED%95%B8%EB%93%A4%EB%A7%81">네트워크 통신 에러 핸들링</a></li>
 
-<li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%E2%9C%8F%EF%B8%8F-%EB%B0%98%EA%B0%91%EA%B0%9C-Tech-%EC%97%90%EB%94%94#pr%EC%97%90-%EB%8C%80%ED%95%9C-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94">네트워크 통신 에러 핸들링</a></li>
+<li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%E2%9C%8F%EF%B8%8F-%EB%B0%98%EA%B0%91%EA%B0%9C-Tech-%EC%97%90%EB%94%94#unauthorized-%EC%97%90%EB%9F%AC-%EB%B6%84%EA%B8%B0-%EC%B2%98%EB%A6%AC">Unauthorized 에러 분기 처리</a></li>
 
-<li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%E2%9C%8F%EF%B8%8F-%EB%B0%98%EA%B0%91%EA%B0%9C-Tech-%EC%97%90%EB%94%94#pr%EC%97%90-%EB%8C%80%ED%95%9C-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94">Unauthorized 에러 분기 처리</a></li>
 
-<li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%E2%9C%8F%EF%B8%8F-%EB%B0%98%EA%B0%91%EA%B0%9C-Tech-%EC%97%90%EB%94%94#pr%EC%97%90-%EB%8C%80%ED%95%9C-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94">Firebase Analytics 및 Crashlytics 를 활용하여 앱 사용자 데이터 수집</a></li>
+<li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%E2%9C%8F%EF%B8%8F-%EB%B0%98%EA%B0%91%EA%B0%9C-Tech-%EC%97%90%EB%94%94#unauthorized-%EC%97%90%EB%9F%AC-%EB%B6%84%EA%B8%B0-%EC%B2%98%EB%A6%AC">Firebase Analytics 및 Crashlytics 를 활용하여 앱 사용자 데이터 수집</a></li>
 
+
+<li><a href="https://github.com/woowacourse-teams/2024-friendogly/wiki/%E2%9C%8F%EF%B8%8F-%EB%B0%98%EA%B0%91%EA%B0%9C-Tech-%EC%97%90%EB%94%94#google-play-store-%EB%B0%B0%ED%8F%AC-%EC%9E%90%EB%8F%99%ED%99%94">Google Play Store 배포 자동화</a></li>
 
 </ul>
 
