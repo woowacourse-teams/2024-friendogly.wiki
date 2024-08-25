@@ -414,7 +414,7 @@ Remote 모듈을 보게되면 Retrofit을 통해 서버와 통신을 진행하�
 </details>
 
 <details>
-    <summary>Firebase Analytics 및 Crashlytics 활용</summary>
+    <summary>Firebase Analytics 및 Crashlytics 를 활용하여 앱 사용자 데이터 수집</summary>
 
 
 # 📍 유저 행동 분석: Firebase Analytics
