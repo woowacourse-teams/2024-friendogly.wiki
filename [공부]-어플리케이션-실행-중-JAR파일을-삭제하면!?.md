@@ -15,7 +15,7 @@ JAR파일은 실행 시 아래와 같은 일들이 일어난다.
 
 1. Main-Class 로드
     1. JAR파일의 META-INF/MANIFEST.MF 파일에는 어플리케이션 시작 시 실행할 클래스를 지정하고 있다.(보통 `public static void main(String[] args)` 메서드를 가진 클래스)
-    2. JVM은 이 Main-Class를 찾아 해당 클래스 파일을 메모리에 로드하고, `main` 메서를 **준비**한다.
+    2. JVM은 이 Main-Class를 찾아 해당 클래스 파일을 메모리에 로드하고, `main` 메서드를 **준비**한다.
 2. ClassLoader 초기화
     1. JVM은 어플리케이션 실행 중 Class들을 로드하기위해 `ClassLoader` 를 초기화한다.
 3. 클래스 로딩
