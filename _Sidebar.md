@@ -58,7 +58,8 @@
 
 **도도**
 
-- [[문제해결/개선]서버 스웨거 접속이 왜 안될까?](https://github.com/woowacourse-teams/2024-friendogly/wiki/%EC%84%9C%EB%B2%84-%EC%8A%A4%EC%9B%A8%EA%B1%B0-%EC%A0%91%EC%86%8D%EC%95%88%EB%90%98%EB%8A%94-%EB%B2%84%EA%B7%B8-%EC%88%98%EC%A0%95)
+- [[문제해결]서버 스웨거 접속이 왜 안될까?](https://github.com/woowacourse-teams/2024-friendogly/wiki/%EC%84%9C%EB%B2%84-%EC%8A%A4%EC%9B%A8%EA%B1%B0-%EC%A0%91%EC%86%8D%EC%95%88%EB%90%98%EB%8A%94-%EB%B2%84%EA%B7%B8-%EC%88%98%EC%A0%95)
+- [[(문제해결) aws s3 서비스를 key정보 없이 IAM으로 스프링 연동할 수 있을까?]]
 - [[(성능개선) 사용자가 많아지면, 서버 한대로 버틸 수 있을까?]]
 - [[(성능개선) 사용자가 많아지면, 조회속도가 많이 느려진다.]]
 - [[공부] PUT VS PATCH](https://github.com/woowacourse-teams/2024-friendogly/wiki/PUT-VS-PATCH)
