@@ -66,3 +66,6 @@ JAR파일은 실행 시 아래와 같은 일들이 일어난다.
 리눅스에서는 삭제가 될 수도있는데, UI상으로만 삭제되고 JarInputStream의 fd의 락을 계속 잡고있다고한다. UI상으로는 삭제 된 것처럼 보여도 실제로는 존재하고 락이 풀리면 실제로 반영된다고한다.
 
 윈도우에서는 UI부터 삭제안되도록 막혀있다.
+
+### 참고
+https://docs.oracle.com/javase/tutorial/deployment/jar/index.html
