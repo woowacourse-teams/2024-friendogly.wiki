@@ -51,8 +51,6 @@
 - [[(문제해결) MockAPI 적용해보기]]
 - [[(성능개선) DB 마이그레이션 서비스 무중단으로 해보기]]
 - [[(성능개선) 사용자가 많아지면, 서버 한대로 버틸 수 있을까?]]
-- [[(성능개선) 사용자가 많아지면, 조회속도가 많이 느려진다.]]
-- [[공부] PUT VS PATCH](https://github.com/woowacourse-teams/2024-friendogly/wiki/PUT-VS-PATCH)
 - [[공부] 서버 실행 중, JAR파일을 삭제하면!?](https://github.com/woowacourse-teams/2024-friendogly/wiki/%5B%EA%B3%B5%EB%B6%80%5D-%EC%96%B4%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%8B%A4%ED%96%89-%EC%A4%91-JAR%ED%8C%8C%EC%9D%BC%EC%9D%84-%EC%82%AD%EC%A0%9C%ED%95%98%EB%A9%B4!%3F)
 - [[[공부] classPath란?](https://github.com/woowacourse-teams/2024-friendogly/wiki/%5B%EA%B3%B5%EB%B6%80%5D-classPath%EB%9E%80%3F)
 
